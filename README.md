@@ -29,20 +29,11 @@
 | 2024.12 | **Outstanding Paper Award**, KSC 2024 (first author)<br/><sub>Monitoring and controlling intra-container activity with LSM and eBPF in multi-container environments</sub> | KIISE |
 | 2022.10 | **Presidential Science Scholarship** | Korea Student Aid Foundation |
 
-### 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,py,js,ts,vue,html,linux,docker,bash,git&theme=dark" alt="Tech Stack"/>
-</p>
 
 ### 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KoYejune0302&theme=tokyonight" width="98%" alt="Profile Details"/>
-</p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KoYejune0302&theme=tokyonight" width="49%" alt="Stats"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=KoYejune0302&theme=tokyonight" width="49%" alt="Top Languages by Commit"/>
 </p>
 <p align="center">
   <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=KoYejune0302&theme=tokyonight&hide_border=true" width="98%" alt="GitHub Streak"/></a>
